@@ -164,7 +164,7 @@ one run without touching the build script — e.g. in a CI matrix:
 
 | | |
 |---|---|
-| **Gradle** | 8.5 or newer (tested on 8.5, 8.14, 9.0 and 9.8), running on Java 17+. The [configuration cache](https://docs.gradle.org/current/userguide/configuration_cache.html) is supported. |
+| **Gradle** | 8.5 or newer (tested on 8.5, 8.14, 9.0 and 9.9), running on Java 17+. The [configuration cache](https://docs.gradle.org/current/userguide/configuration_cache.html) is supported. |
 | **OS** | Linux, Windows and macOS. On Windows, BuildTools downloads its own Git to build Spigot. |
 | **Plugins** | Spigot/Bukkit plugins (`plugin.yml`) on Spigot and Paper; Paper plugins (`paper-plugin.yml`) on Paper. |
 
@@ -667,7 +667,7 @@ To check that a jar from the [releases](https://github.com/lars-lewerenz/spigot-
 was built by that workflow from this repository:
 
 ```bash
-gh attestation verify spigot-testing-gradle-plugin-0.4.1.jar --repo lars-lewerenz/spigot-testing
+gh attestation verify spigot-testing-gradle-plugin-0.9.0.jar --repo lars-lewerenz/spigot-testing
 ```
 
 ## 🧰 How this repository stays healthy
@@ -751,7 +751,7 @@ one line, no credentials, no extra repositories.
 // build.gradle.kts
 plugins {
     java
-    id("io.github.lars-lewerenz.spigot-testing") version "0.4.1"
+    id("io.github.lars-lewerenz.spigot-testing") version "0.9.0"
 }
 repositories {
     mavenCentral()                                                   // JUnit
