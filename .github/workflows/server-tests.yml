@@ -30,7 +30,6 @@ jobs:
       matrix:
         include: ${{ fromJSON(inputs.servers) }}
     env:
-      SPIGOT_CACHE: ~/.gradle/caches/spigot-testing
       PROJECT: ${{ matrix.project || 'example-plugin' }}
       # Lets Gradle's toolchains use the JDKs installed below instead of downloading them.
       JDKS: -Dorg.gradle.java.installations.fromEnv=JAVA_HOME_8_X64,JAVA_HOME_17_X64,JAVA_HOME_21_X64,JAVA_HOME_25_X64
@@ -70,14 +69,16 @@ jobs:
 
       # Building Spigot with BuildTools takes a few minutes, so the jar is cached. (Paper is a
       # quick download.) Bump the "v1" to force a rebuild, e.g. to pick up new Spigot builds.
+      # The jar lands in Gradle's user home. On Windows, setup-gradle moves that to another drive;
+      # on Linux it is ~/.gradle, written that way so the existing caches (and ci.yml's) still match.
       - name: Restore Spigot ${{ matrix.version }}
         if: matrix.server == 'Spigot' && !inputs.fresh_spigot
         id: spigot-cache
         uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: |
-            ${{ env.SPIGOT_CACHE }}/servers/spigot-${{ matrix.version }}.jar
-            ${{ env.SPIGOT_CACHE }}/versions/${{ matrix.version }}.json
+            ${{ runner.os == 'Windows' && env.GRADLE_USER_HOME || '~/.gradle' }}/caches/spigot-testing/servers/spigot-${{ matrix.version }}.jar
+            ${{ runner.os == 'Windows' && env.GRADLE_USER_HOME || '~/.gradle' }}/caches/spigot-testing/versions/${{ matrix.version }}.json
           key: spigot-${{ matrix.version }}${{ runner.os == 'Windows' && '-windows' || '' }}-v1
       - name: Build Spigot ${{ matrix.version }}
         if: matrix.server == 'Spigot' && (inputs.fresh_spigot || steps.spigot-cache.outputs.cache-hit != 'true')
@@ -90,8 +91,8 @@ jobs:
         uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: |
-            ${{ env.SPIGOT_CACHE }}/servers/spigot-${{ matrix.version }}.jar
-            ${{ env.SPIGOT_CACHE }}/versions/${{ matrix.version }}.json
+            ${{ runner.os == 'Windows' && env.GRADLE_USER_HOME || '~/.gradle' }}/caches/spigot-testing/servers/spigot-${{ matrix.version }}.jar
+            ${{ runner.os == 'Windows' && env.GRADLE_USER_HOME || '~/.gradle' }}/caches/spigot-testing/versions/${{ matrix.version }}.json
           key: spigot-${{ matrix.version }}${{ runner.os == 'Windows' && '-windows' || '' }}-v1
 
       - name: Run server tests
