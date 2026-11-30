@@ -2,11 +2,19 @@
 # New Minecraft versions usually need MCProtocolLib and ViaProxy updates: those get their own
 # pull request, since they matter most for compatibility.
 version: 2
+# Dependabot can only reach hosts on GitHub's allowlist or declared here. ViaVersion's repository
+# (ViaProxy and the Via* plugins) isn't on the allowlist; it needs no credentials.
+registries:
+  viaversion:
+    type: maven-repository
+    url: https://repo.viaversion.com/everything
 updates:
   - package-ecosystem: gradle
     directories:
       - "/"           # the root build and gradle/libs.versions.toml
       - "/framework"  # the framework build (plugins it applies)
+    registries:
+      - viaversion
     schedule:
       interval: weekly
       day: monday

@@ -33,6 +33,10 @@ spigot-api = { module = "org.spigotmc:spigot-api", version.ref = "spigot-api" }
 paper-api = { module = "io.papermc.paper:paper-api", version.ref = "paper-api" }
 placeholderapi = { module = "me.clip:placeholderapi", version.ref = "placeholderapi" }
 viaversion-api = { module = "com.viaversion:viaversion-api", version.ref = "viaversion" }
+# Not dependencies: the Paper example installs their release jars (see its build script). Listed
+# so that Dependabot reports new versions, together with ViaVersion.
+viabackwards = { module = "com.viaversion:viabackwards-common", version.ref = "viabackwards" }
+viarewind = { module = "com.viaversion:viarewind-common", version.ref = "viarewind" }
 errorprone-core = { module = "com.google.errorprone:error_prone_core", version.ref = "errorprone" }
 
 [plugins]
