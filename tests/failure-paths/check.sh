@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Runs the projects in this folder, which are supposed to fail, and checks that each fails the
 # way it should: with a clear message, and quickly. Pass extra Gradle arguments if needed, e.g.
-# ./check.sh -Porg.gradle.java.installations.fromEnv=JAVA_HOME_25_X64
+# ./check.sh -Dorg.gradle.java.installations.fromEnv=JAVA_HOME_25_X64
 set -uo pipefail
 cd "$(dirname "$0")"
 root=../..

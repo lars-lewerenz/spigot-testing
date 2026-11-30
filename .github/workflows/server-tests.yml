@@ -33,7 +33,7 @@ jobs:
       SPIGOT_CACHE: ~/.gradle/caches/spigot-testing
       PROJECT: ${{ matrix.project || 'example-plugin' }}
       # Lets Gradle's toolchains use the JDKs installed below instead of downloading them.
-      JDKS: -Porg.gradle.java.installations.fromEnv=JAVA_HOME_8_X64,JAVA_HOME_17_X64,JAVA_HOME_21_X64,JAVA_HOME_25_X64
+      JDKS: -Dorg.gradle.java.installations.fromEnv=JAVA_HOME_8_X64,JAVA_HOME_17_X64,JAVA_HOME_21_X64,JAVA_HOME_25_X64
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:

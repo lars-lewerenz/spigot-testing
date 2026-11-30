@@ -90,7 +90,7 @@ jobs:
             ~/.gradle/caches/spigot-testing/versions/1.8.8.json
           key: spigot-1.8.8-v1
       - name: Projects that must fail, fail clearly
-        run: tests/failure-paths/check.sh -Porg.gradle.java.installations.fromEnv=JAVA_HOME_8_X64,JAVA_HOME_17_X64,JAVA_HOME_21_X64,JAVA_HOME_25_X64
+        run: tests/failure-paths/check.sh -Dorg.gradle.java.installations.fromEnv=JAVA_HOME_8_X64,JAVA_HOME_17_X64,JAVA_HOME_21_X64,JAVA_HOME_25_X64
 
   server-tests:
     name: Server tests
