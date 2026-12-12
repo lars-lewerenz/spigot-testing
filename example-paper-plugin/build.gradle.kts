@@ -19,7 +19,7 @@ tasks.withType<JavaCompile>().configureEach {
 
 spigotTesting {
     versions = listOf()                      // Paper plugins don't run on Spigot
-    paperVersions = listOf("1.21.11", "26.3")
+    paperVersions = listOf("1.21.11", "26.4")
     // ViaVersion with its add-ons lets players on other client versions join, like on many real
     // servers; Bots.join(name, "1.8.8") joins as such a player.
     val via = "https://github.com/ViaVersion"

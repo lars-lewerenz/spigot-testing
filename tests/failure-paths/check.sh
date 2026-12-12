@@ -7,7 +7,7 @@ cd "$(dirname "$0")"
 root=../..
 failed=0
 
-expect_failure() { # project, server ("Spigot 1.8.8" / "Paper 26.3"), max seconds, expected texts...
+expect_failure() { # project, server ("Spigot 1.8.8" / "Paper 26.4"), max seconds, expected texts...
     local project=$1 server=$2 max=$3; shift 3
     local type=${server%% *} version=${server#* }
     local versions
@@ -38,7 +38,7 @@ expect_failure() { # project, server ("Spigot 1.8.8" / "Paper 26.3"), max second
 
 EXTRA_ARGS=("$@")
 # Spigot doesn't load the harness when the plugin under test fails to load; modern Paper does.
-for server in "Spigot 1.8.8" "Paper 26.3"; do
+for server in "Spigot 1.8.8" "Paper 26.4"; do
     expect_failure failing-test "$server" 240 \
         "1 server test(s) failed on {server}" \
         "failsOnPurpose()" \

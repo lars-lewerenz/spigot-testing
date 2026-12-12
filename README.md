@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="docs/banner.svg" alt="spigot-testing: real-server tests for Spigot &amp; Paper plugins, from Minecraft 1.8.8 to 26.3, with Gradle and JUnit 5" width="100%">
+<img src="docs/banner.svg" alt="spigot-testing: real-server tests for Spigot &amp; Paper plugins, from Minecraft 1.8.8 to 26.4, with Gradle and JUnit 5" width="100%">
 
 Your plugin, on real servers, against real players, on every Minecraft version you support.
 
 [![CI](https://github.com/lars-lewerenz/spigot-testing/actions/workflows/ci.yml/badge.svg)](https://github.com/lars-lewerenz/spigot-testing/actions/workflows/ci.yml)
-![Minecraft](https://img.shields.io/badge/Minecraft-1.8.8%20%E2%86%92%2026.3-62B47A)
+![Minecraft](https://img.shields.io/badge/Minecraft-1.8.8%20%E2%86%92%2026.4-62B47A)
 ![Servers](https://img.shields.io/badge/servers-Spigot%20%7C%20Paper-F7CF0D)
 ![Java](https://img.shields.io/badge/Java-8%20%E2%86%92%2025-ED8B00?logo=openjdk&logoColor=white)
 ![Gradle](https://img.shields.io/badge/Gradle-9-02303A?logo=gradle&logoColor=white)
@@ -65,14 +65,14 @@ BUILD SUCCESSFUL in 1m 10s
 
 ### Supported servers
 
-Every major Minecraft version from 1.8.8 to 26.3, on **Spigot** and **Paper** — 36 servers, all
+Every major Minecraft version from 1.8.8 to 26.4, on **Spigot** and **Paper** — 38 servers, all
 running the example plugin's full suite (36 tests):
 
-| | 1.8.8 | 1.9.4 | 1.10.2 | 1.11.2 | 1.12.2 | 1.13.2 | 1.14.4 | 1.15.2 | 1.16.5 | 1.17.1 | 1.18.2 | 1.19.4 | 1.20.4 | 1.20.6 | 1.21.4 | 1.21.11 | 26.1.2 | 26.3 |
-|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| **Spigot** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| **Paper**  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| **Java**   | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 17 | 17 | 17 | 17 | 21 | 21 | 21 | 25 | 25 |
+| | 1.8.8 | 1.9.4 | 1.10.2 | 1.11.2 | 1.12.2 | 1.13.2 | 1.14.4 | 1.15.2 | 1.16.5 | 1.17.1 | 1.18.2 | 1.19.4 | 1.20.4 | 1.20.6 | 1.21.4 | 1.21.11 | 26.1.2 | 26.3 | 26.4 |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| **Spigot** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| **Paper**  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| **Java**   | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 17 | 17 | 17 | 17 | 21 | 21 | 21 | 25 | 25 | 25 |
 
 - **Spigot** is built with [BuildTools](https://www.spigotmc.org/wiki/buildtools/) (its jars can't
   be redistributed), **Paper** is downloaded from [PaperMC](https://papermc.io/downloads) and
@@ -83,7 +83,7 @@ running the example plugin's full suite (36 tests):
   then becomes a Paper plugin itself, so tests can use your plugin's classes. See
   [`example-paper-plugin`](example-paper-plugin).
 - CI tests 8 of them on every push; the [compatibility workflow](.github/workflows/compatibility.yml)
-  runs all 36 on demand. Versions in between work the same way — just list them.
+  runs all 38 on demand. Versions in between work the same way — just list them.
 
 ## 🚀 Quick start
 
@@ -110,8 +110,8 @@ tasks.withType<JavaCompile>().configureEach {
 }
 
 spigotTesting {
-    versions = listOf("1.8.8", "1.21.11", "26.3")  // Spigot
-    paperVersions = listOf("1.21.11", "26.3")      // Paper
+    versions = listOf("1.8.8", "1.21.11", "26.4")  // Spigot
+    paperVersions = listOf("1.21.11", "26.4")      // Paper
 }
 ```
 
@@ -150,7 +150,7 @@ class MyPluginTest {
 | `./gradlew test` | unit tests (`src/test`) on the build JVM — seconds |
 | `./gradlew serverTest` | server tests (`src/serverTest`) on every configured server |
 | `./gradlew serverTest_1_21_11` | … on Spigot 1.21.11 only |
-| `./gradlew serverTest_paper_26_3` | … on Paper 26.3 only |
+| `./gradlew serverTest_paper_26_4` | … on Paper 26.4 only |
 | `./gradlew check` | all of it |
 
 Add `--continue` to see every server's results even when one of them fails. To pick servers for
@@ -282,7 +282,7 @@ src/serverTest/
 │       └── LuckPerms/…            ← other plugins' folders
 ├── server-paper/                  ← Paper only     ┐
 ├── server-1.8.8/                  ← one version    ├ layered on top, later wins
-└── server-paper-26.3/             ← one server     ┘
+└── server-paper-26.4/             ← one server     ┘
 ```
 
 - Files are copied as they are, subfolders included; later layers replace files of earlier ones.
@@ -531,7 +531,7 @@ the bot sees and sends goes through ViaVersion's translation, as it would for th
 ```java
 @Test
 void oneEightPlayersAreWelcomed() {
-    Bot oldie = Bots.join("Oldie", "1.8.8");                  // on a 26.3 server
+    Bot oldie = Bots.join("Oldie", "1.8.8");                  // on a 26.4 server
 
     assertEquals(ChatColor.GOLD + "Welcome to Paper, Oldie!", oldie.awaitMessage("Welcome"));
 }
@@ -620,7 +620,7 @@ Pick custom servers for one run with `-PspigotTesting.customServers=windspigot` 
 ```kotlin
 spigotTesting {
     versions = listOf("1.8.8", "1.21.11")              // Spigot versions
-    paperVersions = listOf("26.3")                     // Paper versions
+    paperVersions = listOf("26.4")                     // Paper versions
     customServers.register("fork") { … }               // your own server jars, see above
     pluginUrls.add("https://…/OtherPlugin.jar")        // other plugins for the test servers
     pluginJar = tasks.shadowJar.flatMap { it.archiveFile } // default: the jar task's output
@@ -674,7 +674,7 @@ gh attestation verify spigot-testing-gradle-plugin-0.9.0.jar --repo lars-leweren
 
 - **CI** on every push and pull request: the framework's own tests on Linux and Windows, both
   example plugins on 10 servers, and projects that must fail ([`tests/failure-paths`](tests/failure-paths)).
-- **Weekly compatibility run** ([`compatibility.yml`](.github/workflows/compatibility.yml)): all 36
+- **Weekly compatibility run** ([`compatibility.yml`](.github/workflows/compatibility.yml)): all 38
   servers every Monday, with Spigot built fresh and Paper's latest build, so a new server build
   that breaks something shows up within a week.
 - **Linters**: [Error Prone](https://errorprone.info) checks all framework code while it compiles

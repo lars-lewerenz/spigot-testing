@@ -108,11 +108,11 @@ jobs:
          {"server": "Spigot", "version": "1.12.2"},
          {"server": "Spigot", "version": "1.20.4"},
          {"server": "Spigot", "version": "1.21.11"},
-         {"server": "Spigot", "version": "26.3"},
+         {"server": "Spigot", "version": "26.4"},
          {"server": "Paper", "version": "1.8.8"},
          {"server": "Paper", "version": "1.21.11"},
-         {"server": "Paper", "version": "26.3"},
+         {"server": "Paper", "version": "26.4"},
          {"server": "Spigot", "version": "1.8.8", "os": "windows-latest"},
-         {"server": "Paper", "version": "26.3", "os": "windows-latest"},
+         {"server": "Paper", "version": "26.4", "os": "windows-latest"},
          {"project": "example-paper-plugin", "server": "Paper", "version": "1.21.11"},
-         {"project": "example-paper-plugin", "server": "Paper", "version": "26.3"}]
+         {"project": "example-paper-plugin", "server": "Paper", "version": "26.4"}]
