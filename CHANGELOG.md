@@ -1,12 +1,14 @@
 # Changelog
 
-## [Unreleased]
+## [0.10.0]
 
 ### New
 
 - **Minecraft 26.4** on Spigot and Paper. Bots join 26.4 servers through ViaProxy 3.5.0, which the
   plugin now uses (with ViaVersion and ViaBackwards 5.13.0 and ViaRewind 4.2.1). PaperMC still marks
   its 26.4 builds as alpha.
+
+Tested on all 38 servers (19 versions, Spigot and Paper).
 
 ## [0.9.0]
 
