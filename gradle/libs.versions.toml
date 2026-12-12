@@ -7,7 +7,7 @@ junit = "5.14.5"
 # Bot client: MCProtocolLib speaks the newest protocol; ViaProxy translates to older servers.
 # New Minecraft versions usually need both updated.
 mcprotocollib = "26.3-4"
-viaproxy = "3.4.14"
+viaproxy = "3.5.0"
 adventure = "5.2.0"
 slf4j = "2.0.20"
 # Compatibility floors: plugins compile against the oldest API they support, so the same jar
@@ -16,9 +16,9 @@ spigot-api = "1.8.8-R0.1-SNAPSHOT"
 paper-api = "1.21.11-R0.1-SNAPSHOT"
 placeholderapi = "2.12.3"
 # Installed on the Paper example's servers, so bots can join as other client versions.
-viaversion = "5.12.3"
-viabackwards = "5.12.3"
-viarewind = "4.2.0"
+viaversion = "5.13.0"
+viabackwards = "5.13.0"
+viarewind = "4.2.1"
 errorprone = "2.53.0"
 
 [libraries]
