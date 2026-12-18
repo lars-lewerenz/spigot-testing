@@ -93,7 +93,7 @@ running the example plugin's full suite (36 tests):
 // build.gradle.kts
 plugins {
     java
-    id("io.github.lars-lewerenz.spigot-testing") version "0.10.0"
+    id("io.github.lars-lewerenz.spigot-testing") version "0.10.1"
 }
 
 repositories {
@@ -667,7 +667,7 @@ To check that a jar from the [releases](https://github.com/lars-lewerenz/spigot-
 was built by that workflow from this repository:
 
 ```bash
-gh attestation verify spigot-testing-gradle-plugin-0.10.0.jar --repo lars-lewerenz/spigot-testing
+gh attestation verify spigot-testing-gradle-plugin-0.10.1.jar --repo lars-lewerenz/spigot-testing
 ```
 
 ## 🧰 How this repository stays healthy
@@ -751,7 +751,7 @@ one line, no credentials, no extra repositories.
 // build.gradle.kts
 plugins {
     java
-    id("io.github.lars-lewerenz.spigot-testing") version "0.10.0"
+    id("io.github.lars-lewerenz.spigot-testing") version "0.10.1"
 }
 repositories {
     mavenCentral()                                                   // JUnit

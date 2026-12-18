@@ -1,11 +1,13 @@
 # Changelog
 
-## [Unreleased]
+## [0.10.1]
 
 ### Compatibility
 
 - **Minecraft 26.4.1** replaces 26.4 in the tested servers. Bots join 26.4.1 servers through
   ViaProxy 3.5.1, which the plugin now uses. PaperMC still marks its 26.4.1 builds as alpha.
+
+Tested on all 38 servers (19 versions, Spigot and Paper).
 
 ## [0.10.0]
 
