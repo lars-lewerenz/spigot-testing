@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
   <title id="title">spigot-testing</title>
-  <desc id="desc">Real-server tests for Spigot and Paper plugins, from Minecraft 1.8.8 to 26.4, with Gradle and JUnit 5.</desc>
+  <desc id="desc">Real-server tests for Spigot and Paper plugins, from Minecraft 1.8.8 to 26.4.1, with Gradle and JUnit 5.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b1220"/>
@@ -79,7 +79,7 @@
     <!-- chips -->
     <g font-family="-apple-system,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" font-weight="600">
       <rect x="298" y="226" width="148" height="34" rx="17" fill="#14532d"/>
-      <text x="372" y="249" text-anchor="middle" fill="#86efac">1.8.8 → 26.4</text>
+      <text x="372" y="249" text-anchor="middle" fill="#86efac">1.8.8 → 26.4.1</text>
       <rect x="456" y="226" width="160" height="34" rx="17" fill="#1e3a5f"/>
       <text x="536" y="249" text-anchor="middle" fill="#93c5fd">Spigot · Paper</text>
       <rect x="626" y="226" width="146" height="34" rx="17" fill="#3b2a5c"/>
@@ -100,7 +100,7 @@
         <text x="18" y="64" fill="#94a3b8">$ ./gradlew serverTest</text>
         <text x="18" y="94" fill="#e2e8f0"><tspan fill="#4ade80">✔</tspan> Spigot 1.8.8</text><text x="302" y="94" text-anchor="end" fill="#86efac">17/17</text>
         <text x="18" y="118" fill="#e2e8f0"><tspan fill="#4ade80">✔</tspan> Spigot 1.21.11</text><text x="302" y="118" text-anchor="end" fill="#86efac">17/17</text>
-        <text x="18" y="142" fill="#e2e8f0"><tspan fill="#4ade80">✔</tspan> Paper 26.4</text><text x="302" y="142" text-anchor="end" fill="#86efac">17/17</text>
+        <text x="18" y="142" fill="#e2e8f0"><tspan fill="#4ade80">✔</tspan> Paper 26.4.1</text><text x="302" y="142" text-anchor="end" fill="#86efac">17/17</text>
         <text x="34" y="166" fill="#64748b">… 38 servers, all green</text>
         <text x="18" y="194" fill="#4ade80" font-weight="700">BUILD SUCCESSFUL</text>
       </g>

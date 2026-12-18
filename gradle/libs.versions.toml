@@ -7,7 +7,7 @@ junit = "5.14.5"
 # Bot client: MCProtocolLib speaks the newest protocol; ViaProxy translates to older servers.
 # New Minecraft versions usually need both updated.
 mcprotocollib = "26.3-4"
-viaproxy = "3.5.0"
+viaproxy = "3.5.1"
 adventure = "5.2.0"
 slf4j = "2.0.20"
 # Compatibility floors: plugins compile against the oldest API they support, so the same jar

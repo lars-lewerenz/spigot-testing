@@ -44,7 +44,7 @@ jobs:
          {"server": "Spigot", "version": "1.21.11"},
          {"server": "Spigot", "version": "26.1.2"},
          {"server": "Spigot", "version": "26.3"},
-         {"server": "Spigot", "version": "26.4"},
+         {"server": "Spigot", "version": "26.4.1"},
          {"server": "Paper", "version": "1.8.8"},
          {"server": "Paper", "version": "1.9.4"},
          {"server": "Paper", "version": "1.10.2"},
@@ -63,4 +63,4 @@ jobs:
          {"server": "Paper", "version": "1.21.11"},
          {"server": "Paper", "version": "26.1.2"},
          {"server": "Paper", "version": "26.3"},
-         {"server": "Paper", "version": "26.4"}]
+         {"server": "Paper", "version": "26.4.1"}]
